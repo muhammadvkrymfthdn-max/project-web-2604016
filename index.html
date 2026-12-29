@@ -56,6 +56,26 @@
       </p>
     </section>
 
+    <section id="registration-crud" class="registration-card" aria-labelledby="crudTitle">
+      <h2 id="crudTitle">Daftar Registrasi</h2>
+      <p id="registrationSummary">Belum ada registrasi.</p>
+      <ul id="registrationList"></ul>
+
+      <form id="registrationForm">
+        <label for="participantName">Nama peserta</label>
+        <input id="participantName" name="participantName" type="text" required maxlength="60">
+
+        <label for="seatRequestCrud">Jumlah kursi</label>
+        <input id="seatRequestCrud" name="seatRequestCrud" type="number" min="1" step="1" required>
+
+        <button type="submit" id="submitRegistrationBtn">Simpan Registrasi</button>
+      </form>
+
+      <p id="crudMessage" class="status neutral" aria-live="polite">
+        Masukkan nama dan jumlah kursi lalu tekan Simpan Registrasi.
+      </p>
+    </section>
+
     <section id="agenda">
       <h2>Agenda</h2>
       <ol>

@@ -107,7 +107,7 @@ nav a:hover {
   flex: 1 1 260px;
 }
 
-/* Registration Form Card (Pertemuan 7) */
+/* Registration Form Card (Pertemuan 7 & 8) */
 .registration-card {
   background: white;
   border: 1px solid #dbe2ea;
@@ -116,7 +116,8 @@ nav a:hover {
   margin-top: 1.5rem;
 }
 
-#seatForm {
+#seatForm,
+#registrationForm {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -124,14 +125,17 @@ nav a:hover {
   margin-bottom: 0.75rem;
 }
 
-#seatRequest {
+#seatRequest,
+#participantName,
+#seatRequestCrud {
   padding: 0.5rem 0.75rem;
   border: 1px solid #94a3b8;
   border-radius: 8px;
   min-width: 140px;
 }
 
-#seatForm button {
+#seatForm button,
+#registrationForm button {
   padding: 0.55rem 1rem;
   border: 0;
   border-radius: 8px;
@@ -141,11 +145,51 @@ nav a:hover {
   cursor: pointer;
 }
 
-#seatForm button:hover {
+#seatForm button:hover,
+#registrationForm button:hover {
   opacity: 0.92;
 }
 
-/* Status Classes (Pertemuan 7) */
+#registrationList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.registration-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.registration-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.registration-actions button {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background: white;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+.registration-actions button:hover {
+  background: #e2e8f0;
+}
+
+/* Status Classes (Pertemuan 7 & 8) */
 .status {
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
