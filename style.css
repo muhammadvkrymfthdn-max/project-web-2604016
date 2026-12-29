@@ -2,152 +2,213 @@
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    color: #1f2937;
-    background: #f5f7fa;
-    line-height: 1.6;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #f5f7fa;
+  line-height: 1.6;
 }
 
 img {
-    max-width: 100%;
-    height: auto;
-    display: block;
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 /* Fluid Container */
 main,
 .container {
-    width: min(100% - 32px, 1100px);
-    margin-inline: auto;
-    padding: 2rem 0 3rem;
+  width: min(100% - 32px, 1100px);
+  margin-inline: auto;
+  padding: 2rem 0 3rem;
 }
 
 /* Typography Hierarchy */
 h1,
 h2,
 h3 {
-    color: #17365d;
-    line-height: 1.2;
+  color: #17365d;
+  line-height: 1.2;
 }
 
 h1 {
-    font-size: 2rem;
-    margin-top: 0;
-    margin-bottom: 0.75rem;
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
 }
 
 h2 {
-    margin-top: 2rem;
-    margin-bottom: 0.75rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
 }
 
 p {
-    margin-top: 0;
+  margin-top: 0;
 }
 
 /* Header */
 header {
-    background: #17365d;
-    color: white;
-    padding: 2rem 4%;
+  background: #17365d;
+  color: white;
+  padding: 2rem 4%;
 }
 
 header h1 {
-    color: white;
+  color: white;
 }
 
 /* Navigation - Responsive Flexbox */
 nav {
-    background: white;
-    padding: 0.75rem 4%;
-    border-bottom: 1px solid #dbe2ea;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px 16px;
+  background: white;
+  padding: 0.75rem 4%;
+  border-bottom: 1px solid #dbe2ea;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
 }
 
 nav ul,
 .site-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px 16px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 nav a {
-    color: #17365d;
-    font-weight: 700;
-    text-decoration: none;
+  color: #17365d;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 nav a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 /* Cards - Adaptive Flexbox */
 .card-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 .card {
-    background: white;
-    border: 1px solid #a2abb6;
-    border-radius: 10px;
-    padding: 1.25rem;
-    margin-bottom: 1rem;
-    flex: 1 1 260px;
+  background: white;
+  border: 1px solid #a2abb6;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  flex: 1 1 260px;
+}
+
+/* Registration Form Card (Pertemuan 7) */
+.registration-card {
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+#seatForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+#seatRequest {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  min-width: 140px;
+}
+
+#seatForm button {
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background: #17365d;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#seatForm button:hover {
+  opacity: 0.92;
+}
+
+/* Status Classes (Pertemuan 7) */
+.status {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid currentColor;
+  margin-bottom: 0;
+}
+
+.status.neutral {
+  opacity: 0.8;
+  color: #334155;
+}
+
+.status.success {
+  font-weight: 700;
+  color: #0b6b3a;
+}
+
+.status.error {
+  font-weight: 700;
+  color: #b91c1c;
 }
 
 /* Utility Classes */
 .highlight {
-    color: #0b6b3a;
-    font-weight: 600;
+  color: #0b6b3a;
+  font-weight: 600;
 }
 
 .note {
-    background: white;
-    border-left: 4px solid #c07a00;
-    padding: 0.75rem 1rem;
-    margin-bottom: 1rem;
+  background: white;
+  border-left: 4px solid #c07a00;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
 }
 
 /* Footer */
 footer {
-    background: #dbe2ea;
-    padding: 1.25rem 4%;
+  background: #dbe2ea;
+  padding: 1.25rem 4%;
 }
 
 /* Media Query: penyesuaian saat layar sempit */
 @media (max-width: 700px) {
-    h1 {
-        font-size: 1.65rem;
-    }
+  h1 {
+    font-size: 1.65rem;
+  }
 
-    header {
-        padding: 1.5rem 4%;
-    }
+  header {
+    padding: 1.5rem 4%;
+  }
 
-    .hero {
-        padding: 32px 0;
-    }
+  .hero {
+    padding: 32px 0;
+  }
 
-    .hero-actions {
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-    }
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
 
-    .hero-actions a {
-        width: 100%;
-        text-align: center;
-    }
+  .hero-actions a {
+    width: 100%;
+    text-align: center;
+  }
 }

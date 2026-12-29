@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechStarter Day</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStarter Day</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,11 +22,10 @@
   </header>
 
   <main class="container">
-        <!-- section akan ditambahkan disini -->
     <section id="tentang">
       <h2>Tentang TechStarter Day</h2>
       <p class="highlight">
-      TechStarter Day adalah kegiatan pengenalan dunia pengembangan web untuk mahasiswa baru Teknologi Informasi.
+        TechStarter Day adalah kegiatan pengenalan dunia pengembangan web untuk mahasiswa baru Teknologi Informasi.
       </p>
       <button id="checkSeatBtn" type="button">Cek Sisa Kursi</button>
 
@@ -37,6 +36,26 @@
         </p>
       </article>
     </section>
+
+    <section id="registration" class="registration-card" aria-labelledby="registrationTitle">
+      <h2 id="registrationTitle">Cek Ketersediaan Kursi</h2>
+      <form id="seatForm">
+        <label for="seatRequest">Jumlah kursi yang dibutuhkan</label>
+        <input
+          id="seatRequest"
+          name="seatRequest"
+          type="number"
+          min="1"
+          step="1"
+          required
+        >
+        <button type="submit">Cek Kursi</button>
+      </form>
+      <p id="seatMessage" class="status neutral" aria-live="polite">
+        Masukkan jumlah kursi lalu tekan Cek Kursi.
+      </p>
+    </section>
+
     <section id="agenda">
       <h2>Agenda</h2>
       <ol>
@@ -52,9 +71,9 @@
       <figure>
         <img
           src="assets/images/lab-komputer.jpeg"
-          alt="Mahasiswa menggunakan komputer dilabolatorium untuk praktik pengembangan web"
-          >
-        <figcaption>Praktik dimulai dari memahami alat dan struktur sebelum mengajar tampilan.</figcaption>
+          alt="Mahasiswa menggunakan komputer di laboratorium untuk praktik pengembangan web"
+        >
+        <figcaption>Praktik dimulai dari memahami alat dan struktur sebelum mengejar tampilan.</figcaption>
       </figure>
       <ul>
         <li>Membaca struktur halaman sebagai developer.</li>
@@ -69,3 +88,4 @@
     <p>Project Aplikasi Web Semester 1</p>
   </footer>
 </body>
+</html>
