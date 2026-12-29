@@ -135,7 +135,8 @@ nav a:hover {
 }
 
 #seatForm button,
-#registrationForm button {
+#registrationForm button,
+#reloadMentors {
   padding: 0.55rem 1rem;
   border: 0;
   border-radius: 8px;
@@ -146,7 +147,8 @@ nav a:hover {
 }
 
 #seatForm button:hover,
-#registrationForm button:hover {
+#registrationForm button:hover,
+#reloadMentors:hover {
   opacity: 0.92;
 }
 
@@ -189,12 +191,36 @@ nav a:hover {
   background: #e2e8f0;
 }
 
-/* Status Classes (Pertemuan 7 & 8) */
+/* Mentor Directory (Pertemuan 9) */
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.mentor-card {
+  background: #f8fafc;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.mentor-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+
+.mentor-card p {
+  margin-bottom: 0.35rem;
+}
+
+/* Status Classes (Pertemuan 7, 8 & 9) */
 .status {
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
   border: 1px solid currentColor;
-  margin-bottom: 0;
+  margin-bottom: 1rem;
 }
 
 .status.neutral {
@@ -202,14 +228,16 @@ nav a:hover {
   color: #334155;
 }
 
-.status.success {
+.status.success,
+.status-success {
   font-weight: 700;
-  color: #0b6b3a;
+  color: #067647;
 }
 
-.status.error {
+.status.error,
+.status-error {
   font-weight: 700;
-  color: #b91c1c;
+  color: #b42318;
 }
 
 /* Utility Classes */
